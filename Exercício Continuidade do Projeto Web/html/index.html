@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="pt">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="../css/bootstrap.min.css" />
+    <link rel="stylesheet" href="../js/bootstrap.min.js" />
+
+    <title>Projeto Web</title>
+  </head>
+
+  <body>
+    <header class="d-flex justify-content-between align-items-center p-3">
+      <a href="../html/index.html">
+        <img src="../image/logo.png" alt="Logo PlanetX" width="120" />
+      </a>
+
+      <button aria-label="Abrir menu" id="btn-mobile">☰</button>
+
+      <ul id="menu" class="d-flex gap-3 list-unstyled m-0">
+        <li><a class="linkMenu" href="./index.html">Home</a></li>
+        <li><a class="linkMenu" href="./sobre.html">Sobre</a></li>
+        <li><a class="linkMenu" href="./serviço.html">Serviços</a></li>
+        <li><a class="linkMenu" href="#">Contato</a></li>
+      </ul>
+    </header>
+
+    <main>
+      <!-- CAROUSEL -->
+      <div
+        id="carouselExampleInterval"
+        class="carousel slide"
+        data-bs-ride="carousel"
+      >
+        <div class="carousel-inner">
+          <div class="carousel-item active" data-bs-interval="2000">
+            <img
+              src="../image/banner2.png"
+              class="d-block w-100"
+              alt="Banner 1"
+            />
+          </div>
+
+          <div class="carousel-item" data-bs-interval="2000">
+            <img
+              src="../image/banner3.png"
+              class="d-block w-100"
+              alt="Banner 2"
+            />
+          </div>
+
+          <div class="carousel-item" data-bs-interval="2000">
+            <img
+              src="../image/banner4.png"
+              class="d-block w-100"
+              alt="Banner 3"
+            />
+          </div>
+
+          <div class="carousel-item" data-bs-interval="2000">
+            <img
+              src="../image/banner5.png"
+              class="d-block w-100"
+              alt="Banner 4"
+            />
+          </div>
+        </div>
+
+        <button
+          class="carousel-control-prev"
+          type="button"
+          data-bs-target="#carouselExampleInterval"
+          data-bs-slide="prev"
+        >
+          <span class="carousel-control-prev-icon"></span>
+        </button>
+
+        <button
+          class="carousel-control-next"
+          type="button"
+          data-bs-target="#carouselExampleInterval"
+          data-bs-slide="next"
+        >
+          <span class="carousel-control-next-icon"></span>
+        </button>
+      </div>
+
+      <!-- BANNER -->
+      <section class="section-banner-home mt-5">
+        <div class="container">
+          <div class="row align-items-center">
+            <div class="col-md-6">
+              <img
+                src="../image/lacamento.jpg"
+                class="img-fluid"
+                alt="Banner lançamento"
+              />
+            </div>
+
+            <div class="col-md-6">
+              <h1>Conheça os lançamentos de carros 2026</h1>
+
+              <p>
+                Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                Perspiciatis tempore eligendi nisi quasi velit quod.
+              </p>
+
+              <a href="#" class="btn btn-primary">Saiba mais</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- PRODUTOS -->
+      <section class="mt-5">
+        <div class="container">
+          <header class="text-center mb-4">
+            <h2>Conheça nossos foguetes</h2>
+
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+          </header>
+
+          <div class="row text-center">
+            <div class="col-6 col-md-3 mb-4">
+              <a href="./produto.html">
+                <img src="../image/banner6.png" class="img-fluid" />
+
+                <p>Nave Spirit<br />R$ 1.000.000</p>
+              </a>
+            </div>
+
+            <div class="col-6 col-md-3 mb-4">
+              <a href="./produto.html">
+                <img src="../image/banner7.jpg" class="img-fluid" />
+
+                <p>Nave Falcon<br />R$ 1.200.000</p>
+              </a>
+            </div>
+
+            <div class="col-6 col-md-3 mb-4">
+              <a href="./produto.html">
+                <img src="../image/banner8.jpg" class="img-fluid" />
+
+                <p>Nave Orion<br />R$ 1.500.000</p>
+              </a>
+            </div>
+
+            <div class="col-6 col-md-3 mb-4">
+              <a href="./produto.html">
+                <img src="../image/banner9.jpg" class="img-fluid" />
+
+                <p>Nave Galaxy<br />R$ 2.000.000</p>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- BOOTSTRAP JS -->
+    <script src="../js/bootstrap.min.js"></script>
+
+    <!--JS -->
+    <script src="../js/script.js"></script>
+  </body>
+</html>
